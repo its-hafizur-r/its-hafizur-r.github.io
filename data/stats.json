@@ -1,13 +1,13 @@
 {
  "_note": "Written by scripts/sync_tiktok.py every day. Don't edit by hand; edit manual.json instead.",
- "updated": "2026-12-05T15:32:27Z",
+ "updated": "2026-12-06T15:35:41Z",
  "source": "tiktok_api",
  "profile": {
-  "followers": 13170,
+  "followers": 13198,
   "following": 60,
-  "likes": 2334133,
-  "videos": 606,
-  "total_views": 30000920,
+  "likes": 2341475,
+  "videos": 604,
+  "total_views": 30109111,
   "total_views_complete": true
  },
  "recent": {
@@ -25,10 +25,10 @@
   {
    "id": "7694274023546424598",
    "title": "Zootopia land at Shanghai Disneyland 🐰🦊🇨🇳🚓 #shanghaidisneyland #zootopia #disneyland #shanghai #disney ",
-   "views": 2420457,
-   "likes": 249423,
-   "comments": 521,
-   "shares": 52905,
+   "views": 2454832,
+   "likes": 252618,
+   "comments": 535,
+   "shares": 53434,
    "created": 1791462781,
    "url": "https://www.tiktok.com/@hafizur_r/video/7694274023546424598?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7694274023546424598.jpg"
@@ -36,10 +36,10 @@
   {
    "id": "7670640672700976417",
    "title": "The best Jurassic Park/World ride is in Universal Studios Beijing 🇨🇳 #universalstudio #beijing #jurassicworld #jurassicpark #china ",
-   "views": 2262093,
-   "likes": 318056,
+   "views": 2263521,
+   "likes": 318122,
    "comments": 965,
-   "shares": 58091,
+   "shares": 58107,
    "created": 1785960208,
    "url": "https://www.tiktok.com/@hafizur_r/video/7670640672700976417?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7670640672700976417.jpg"
@@ -47,10 +47,10 @@
   {
    "id": "7694696372934642966",
    "title": "At this point they should just allow phones on the Tron ride, everyone wants to do the trend! #tron #shanghaidisneyland #disneyworld #disney",
-   "views": 1807958,
-   "likes": 69570,
-   "comments": 283,
-   "shares": 2314,
+   "views": 1844545,
+   "likes": 71836,
+   "comments": 291,
+   "shares": 2349,
    "created": 1791564300,
    "url": "https://www.tiktok.com/@hafizur_r/video/7694696372934642966?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7694696372934642966.jpg"
@@ -58,10 +58,10 @@
   {
    "id": "7652421190723652886",
    "title": "Million dollar view 🇨🇳 #china #chongqing #views #chinatravel #travel ",
-   "views": 1379703,
-   "likes": 205337,
+   "views": 1384009,
+   "likes": 205907,
    "comments": 415,
-   "shares": 23259,
+   "shares": 23321,
    "created": 1781718158,
    "url": "https://www.tiktok.com/@hafizur_r/video/7652421190723652886?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7652421190723652886.jpg"
@@ -69,10 +69,10 @@
   {
    "id": "7648241796643867926",
    "title": "Million dollar view for cheap  📍Berkin hotel Chongqing  #china #chongqing #chinatravel #chinatrip #travelinspo ",
-   "views": 931946,
-   "likes": 112111,
+   "views": 932522,
+   "likes": 112138,
    "comments": 1459,
-   "shares": 15922,
+   "shares": 15924,
    "created": 1780745067,
    "url": "https://www.tiktok.com/@hafizur_r/video/7648241796643867926?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7648241796643867926.jpg"
@@ -80,7 +80,7 @@
   {
    "id": "7316219986488446241",
    "title": "#gravitywandsworth #gokarting #arcade #bowling #minigolf #carnivalgames #dateideas #thingstodoinlondon #couplestiktok #coupletok ",
-   "views": 907963,
+   "views": 908024,
    "likes": 59956,
    "comments": 419,
    "shares": 2699,
@@ -91,10 +91,10 @@
   {
    "id": "7657268246541847830",
    "title": "In all my travels One of my Favourite activities ive done in any country; Zhangjiajie Sky Ladder #china #zhangjiajie #travel #itinerary #tra",
-   "views": 668918,
-   "likes": 49253,
+   "views": 669193,
+   "likes": 49259,
    "comments": 391,
-   "shares": 10333,
+   "shares": 10336,
    "created": 1782846699,
    "url": "https://www.tiktok.com/@hafizur_r/video/7657268246541847830?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7657268246541847830.jpg"
@@ -102,10 +102,10 @@
   {
    "id": "7685428540522646806",
    "title": "One of the best activities is to feed Red Pandas 🥺 at Shanghai Wild Animal Park , China 🇨🇳 #redpanda #shanghai #china #chinatravel #travelti",
-   "views": 628329,
-   "likes": 54602,
-   "comments": 156,
-   "shares": 17328,
+   "views": 631748,
+   "likes": 54795,
+   "comments": 159,
+   "shares": 17396,
    "created": 1789403279,
    "url": "https://www.tiktok.com/@hafizur_r/video/7685428540522646806?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7685428540522646806.jpg"
@@ -113,8 +113,8 @@
   {
    "id": "7610875401245560086",
    "title": "Iykyk, uncle had enough had to pull out the shoes real quick 😭 #umrah #umrah2026 #hajj #muslim #muslimtiktok ",
-   "views": 477846,
-   "likes": 32744,
+   "views": 477933,
+   "likes": 32747,
    "comments": 224,
    "shares": 3598,
    "created": 1772045022,
@@ -124,8 +124,8 @@
   {
    "id": "7566369101422005526",
    "title": "Why does everyone including me want to see Japan 🇯🇵😂 #japan #kyoto #tourist #tokyo #travel ",
-   "views": 440354,
-   "likes": 58397,
+   "views": 440390,
+   "likes": 58401,
    "comments": 242,
    "shares": 9852,
    "created": 1761682591,
@@ -135,10 +135,10 @@
   {
    "id": "7487305044476333334",
    "title": "Missing the dubai vibe, I want to travel again! ✈️ #dubai #dubai🇦🇪 #dubaitravel #luxurytravel #luxurylifestyle #muslim #couplestiktok #trave",
-   "views": 434778,
-   "likes": 37634,
+   "views": 434950,
+   "likes": 37643,
    "comments": 86,
-   "shares": 4328,
+   "shares": 4331,
    "created": 1743274057,
    "url": "https://www.tiktok.com/@hafizur_r/video/7487305044476333334?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7487305044476333334.jpg"
@@ -146,7 +146,7 @@
   {
    "id": "7573000664574381334",
    "title": "Was hyped to rewatch the Shibuya Arc, but that was cut so bad, and the Culling game part of the film didnt even leave me excited for the new",
-   "views": 426674,
+   "views": 426706,
    "likes": 20108,
    "comments": 333,
    "shares": 2135,
@@ -159,10 +159,10 @@
   {
    "id": "7694274023546424598",
    "title": "Zootopia land at Shanghai Disneyland 🐰🦊🇨🇳🚓 #shanghaidisneyland #zootopia #disneyland #shanghai #disney ",
-   "views": 2420457,
-   "likes": 249423,
-   "comments": 521,
-   "shares": 52905,
+   "views": 2454832,
+   "likes": 252618,
+   "comments": 535,
+   "shares": 53434,
    "created": 1791462781,
    "url": "https://www.tiktok.com/@hafizur_r/video/7694274023546424598?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7694274023546424598.jpg"
@@ -170,10 +170,10 @@
   {
    "id": "7670640672700976417",
    "title": "The best Jurassic Park/World ride is in Universal Studios Beijing 🇨🇳 #universalstudio #beijing #jurassicworld #jurassicpark #china ",
-   "views": 2262093,
-   "likes": 318056,
+   "views": 2263521,
+   "likes": 318122,
    "comments": 965,
-   "shares": 58091,
+   "shares": 58107,
    "created": 1785960208,
    "url": "https://www.tiktok.com/@hafizur_r/video/7670640672700976417?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7670640672700976417.jpg"
@@ -181,10 +181,10 @@
   {
    "id": "7694696372934642966",
    "title": "At this point they should just allow phones on the Tron ride, everyone wants to do the trend! #tron #shanghaidisneyland #disneyworld #disney",
-   "views": 1807958,
-   "likes": 69570,
-   "comments": 283,
-   "shares": 2314,
+   "views": 1844545,
+   "likes": 71836,
+   "comments": 291,
+   "shares": 2349,
    "created": 1791564300,
    "url": "https://www.tiktok.com/@hafizur_r/video/7694696372934642966?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7694696372934642966.jpg"
@@ -192,10 +192,10 @@
   {
    "id": "7685428540522646806",
    "title": "One of the best activities is to feed Red Pandas 🥺 at Shanghai Wild Animal Park , China 🇨🇳 #redpanda #shanghai #china #chinatravel #travelti",
-   "views": 628329,
-   "likes": 54602,
-   "comments": 156,
-   "shares": 17328,
+   "views": 631748,
+   "likes": 54795,
+   "comments": 159,
+   "shares": 17396,
    "created": 1789403279,
    "url": "https://www.tiktok.com/@hafizur_r/video/7685428540522646806?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7685428540522646806.jpg"
@@ -203,10 +203,10 @@
   {
    "id": "7657268246541847830",
    "title": "In all my travels One of my Favourite activities ive done in any country; Zhangjiajie Sky Ladder #china #zhangjiajie #travel #itinerary #tra",
-   "views": 668918,
-   "likes": 49253,
+   "views": 669193,
+   "likes": 49259,
    "comments": 391,
-   "shares": 10333,
+   "shares": 10336,
    "created": 1782846699,
    "url": "https://www.tiktok.com/@hafizur_r/video/7657268246541847830?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7657268246541847830.jpg"
@@ -214,8 +214,8 @@
   {
    "id": "7705671677606251798",
    "title": "Slow days in Sri Lanka  📍Coconut Palm Beach Hotel #srilanka #srilankatiktok #srilankatiktok🇱🇰 #travel #slowlife ",
-   "views": 4795,
-   "likes": 182,
+   "views": 4829,
+   "likes": 183,
    "comments": 8,
    "shares": 26,
    "created": 1794135600,
@@ -225,10 +225,10 @@
   {
    "id": "7657228482300120342",
    "title": "The Best Activity to do in China, Zhangjiajie 🇨🇳 #china #travel #traveltiktok #zhangjiajie #chinatravel ",
-   "views": 415225,
-   "likes": 27917,
+   "views": 415528,
+   "likes": 27922,
    "comments": 385,
-   "shares": 9428,
+   "shares": 9430,
    "created": 1782837441,
    "url": "https://www.tiktok.com/@hafizur_r/video/7657228482300120342?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7657228482300120342.jpg"
@@ -236,7 +236,7 @@
   {
    "id": "7376007870606773537",
    "title": "Dream Island 🏝️ #travel #maldives #fyp ",
-   "views": 37237,
+   "views": 37249,
    "likes": 3150,
    "comments": 14,
    "shares": 498,
@@ -247,10 +247,10 @@
   {
    "id": "7652421190723652886",
    "title": "Million dollar view 🇨🇳 #china #chongqing #views #chinatravel #travel ",
-   "views": 1379703,
-   "likes": 205337,
+   "views": 1384009,
+   "likes": 205907,
    "comments": 415,
-   "shares": 23259,
+   "shares": 23321,
    "created": 1781718158,
    "url": "https://www.tiktok.com/@hafizur_r/video/7652421190723652886?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7652421190723652886.jpg"
@@ -258,10 +258,10 @@
   {
    "id": "7648241796643867926",
    "title": "Million dollar view for cheap  📍Berkin hotel Chongqing  #china #chongqing #chinatravel #chinatrip #travelinspo ",
-   "views": 931946,
-   "likes": 112111,
+   "views": 932522,
+   "likes": 112138,
    "comments": 1459,
-   "shares": 15922,
+   "shares": 15924,
    "created": 1780745067,
    "url": "https://www.tiktok.com/@hafizur_r/video/7648241796643867926?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7648241796643867926.jpg"
@@ -269,7 +269,7 @@
   {
    "id": "7625358427052592406",
    "title": "Replying to @Dr_James_Bond Make sure you check these Saudi Perfumes when you go for Hajj and Umrah #Reef #Gissah #Osma #umrah #muslimtiktok ",
-   "views": 19082,
+   "views": 19125,
    "likes": 365,
    "comments": 17,
    "shares": 54,
@@ -280,10 +280,10 @@
   {
    "id": "7487305044476333334",
    "title": "Missing the dubai vibe, I want to travel again! ✈️ #dubai #dubai🇦🇪 #dubaitravel #luxurytravel #luxurylifestyle #muslim #couplestiktok #trave",
-   "views": 434778,
-   "likes": 37634,
+   "views": 434950,
+   "likes": 37643,
    "comments": 86,
-   "shares": 4328,
+   "shares": 4331,
    "created": 1743274057,
    "url": "https://www.tiktok.com/@hafizur_r/video/7487305044476333334?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7487305044476333334.jpg"
@@ -291,8 +291,8 @@
   {
    "id": "7368945163617537312",
    "title": "Good vibes only #vacation #maldives #travel ",
-   "views": 115082,
-   "likes": 6377,
+   "views": 115107,
+   "likes": 6378,
    "comments": 48,
    "shares": 850,
    "created": 1715716250,
@@ -302,10 +302,10 @@
   {
    "id": "7695791861096615190",
    "title": "Big Kid vibes when going Disneyland Shanghai #shanghaidisneyland #shanghai #china #disneyland #disneyworld ",
-   "views": 208945,
-   "likes": 24848,
-   "comments": 139,
-   "shares": 5931,
+   "views": 211942,
+   "likes": 25165,
+   "comments": 140,
+   "shares": 5976,
    "created": 1791819000,
    "url": "https://www.tiktok.com/@hafizur_r/video/7695791861096615190?utm_campaign=tt4d_open_api&utm_source=sbaw7fewleysstbnj0",
    "cover": "assets/covers/7695791861096615190.jpg"
