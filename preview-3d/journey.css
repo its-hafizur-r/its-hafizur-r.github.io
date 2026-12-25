@@ -6,37 +6,20 @@ body.journey { background: transparent; --p1: 0; --p2: 0; --p3: 0; }
 
 /* sky and clouds: the camera sinks through them (p1) */
 .scene .sky { position: absolute; inset: 0; background: linear-gradient(#7fb3dc, #cfe6f5 55%, #fdf4e8); }
-.clouds { position: absolute; inset: -20%; will-change: transform, opacity; }
-.clouds::before, .clouds::after { content: ""; position: absolute; inset: 0; }
-.clouds.back { opacity: calc(1 - var(--p1) * 1.2);
-  transform: scale(calc(1 + var(--p1) * 1.4)) translateY(calc(var(--p1) * -8%)); }
-.clouds.front { opacity: calc(1 - var(--p1) * 1.05);
-  transform: scale(calc(1 + var(--p1) * 3)) translateY(calc(var(--p1) * -12%)); }
-.clouds.back::before {
-  background:
-    radial-gradient(28% 12% at 15% 62%, #fff 40%, transparent 70%),
-    radial-gradient(22% 10% at 32% 58%, #fff 40%, transparent 70%),
-    radial-gradient(30% 13% at 78% 66%, #fff 40%, transparent 70%),
-    radial-gradient(24% 11% at 62% 70%, #fff 35%, transparent 70%),
-    radial-gradient(34% 14% at 50% 80%, #fff 45%, transparent 72%);
-  filter: blur(6px); animation: cloudDrift 40s linear infinite alternate; }
-.clouds.back::after {
-  background:
-    radial-gradient(20% 8% at 25% 35%, rgba(255,255,255,.85) 35%, transparent 70%),
-    radial-gradient(18% 7% at 72% 30%, rgba(255,255,255,.8) 35%, transparent 70%);
-  filter: blur(8px); animation: cloudDrift 55s linear infinite alternate-reverse; }
-.clouds.front::before {
-  background:
-    radial-gradient(40% 16% at 8% 92%, #fff 45%, transparent 72%),
-    radial-gradient(38% 15% at 92% 90%, #fff 45%, transparent 72%),
-    radial-gradient(30% 12% at 50% 98%, #fff 45%, transparent 72%),
-    radial-gradient(26% 12% at 30% 85%, rgba(255,255,255,.95) 40%, transparent 72%),
-    radial-gradient(26% 12% at 72% 84%, rgba(255,255,255,.95) 40%, transparent 72%);
-  filter: blur(4px); }
-@keyframes cloudDrift { from { translate: -3% 0; } to { translate: 3% 0; } }
+.clouds { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; will-change: transform, opacity; }
+/* AI photo of real clouds from above: the camera sinks into it */
+.clouds.back { object-position: 50% 60%; transform-origin: 50% 62%;
+  opacity: calc(1 - var(--p1) * 1.25);
+  transform: scale(calc(1.05 + var(--p1) * 1.8)); filter: blur(calc(var(--p1) * 4px));
+  animation: cloudDrift 30s ease-in-out infinite alternate; }
+/* AI cloud wisps on black, screened so only the cloud shows; they rush past the camera */
+.clouds.front { mix-blend-mode: screen; transform-origin: 50% 50%;
+  opacity: calc(min(1, var(--p1) * 5) - var(--p1) * 1.1);
+  transform: scale(calc(1.1 + var(--p1) * 2.6)); }
+@keyframes cloudDrift { from { translate: 0 0; } to { translate: 0 -1.5%; } }
 
 /* the balcony photo appears through the clouds (p1), then the camera pushes out to sea (p2) */
-.room { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;
+.room { display: block; background: #bcd9ee; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;
   transform-origin: 46% 54%;
   opacity: calc(var(--p1) * 1.4 - var(--p3) * 1.6);
   transform: scale(calc(.82 + var(--p1) * .18 + var(--p2) * 2.4));
@@ -80,5 +63,5 @@ body.journey { background: transparent; --p1: 0; --p2: 0; --p3: 0; }
 .journey .under .link-btn { background: rgba(255,255,255,.88); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 
 @media (prefers-reduced-motion: reduce) {
-  .clouds::before, .clouds::after, .rays, .caustics, .bubbles i, .scroll-hint { animation: none !important; }
+  .clouds, .rays, .caustics, .bubbles i, .scroll-hint { animation: none !important; }
 }

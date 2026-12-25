@@ -22,6 +22,9 @@
   addEventListener("resize", paint);
   paint();
 
+  const vid = document.querySelector("video.room");
+  if (vid && matchMedia("(prefers-reduced-motion: reduce)").matches) { vid.removeAttribute("autoplay"); vid.pause(); }
+
   // bubbles
   const box = document.querySelector(".bubbles");
   if (box && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
