@@ -1,0 +1,46 @@
+/* 3D touches preview: depth background, tilting cards, coverflow videos */
+.three-d { perspective: 1200px; }
+/* soft depth glow, painted on the page itself; JS shifts it with scroll, touch and tilt */
+html:has(.three-d) {
+  --ox: 0px; --oy: 0px;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at calc(8% + var(--ox)) calc(6% + var(--oy)), color-mix(in srgb, var(--accent-2) 55%, transparent), transparent 42vmax),
+    radial-gradient(circle at calc(100% - var(--ox) * 1.5) calc(45% - var(--oy) * 1.5), color-mix(in srgb, var(--accent) 38%, transparent), transparent 38vmax),
+    radial-gradient(circle at calc(30% + var(--ox) * 2) calc(100% + var(--oy) * 2), color-mix(in srgb, var(--accent-2) 45%, transparent), transparent 34vmax),
+    radial-gradient(circle at calc(85% - var(--ox)) calc(8% + var(--oy)), rgba(255, 255, 255, .7), transparent 16vmax);
+  background-attachment: fixed;
+}
+body.three-d { background: transparent; }
+.three-d .hero { transform-style: preserve-3d; }
+.three-d .avatar { transition: transform .25s ease-out, box-shadow .25s; animation: floaty 6s ease-in-out infinite;
+  box-shadow: 0 18px 40px rgba(60, 30, 10, .28), 0 0 0 6px color-mix(in srgb, var(--card) 80%, transparent); }
+@keyframes floaty { 0%, 100% { translate: 0 0; } 50% { translate: 0 -6px; } }
+
+.tilt { transform-style: preserve-3d; transition: transform .35s cubic-bezier(.2, .8, .2, 1), box-shadow .35s; will-change: transform; }
+.tilt.live { transition: transform .08s linear, box-shadow .2s; }
+.link-btn.tilt { position: relative; overflow: hidden; }
+.link-btn.highlight.tilt { box-shadow: 0 14px 30px color-mix(in srgb, var(--accent) 40%, transparent); }
+.glare { position: absolute; inset: 0; pointer-events: none; border-radius: inherit; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, .35), transparent 55%); mix-blend-mode: soft-light; }
+.tilt.live .glare { opacity: 1; }
+
+/* videos: coverflow on phones, tilt on desktop */
+.three-d #featured { padding-top: 14px; padding-bottom: 18px; }
+.three-d #featured .vid { transform-style: preserve-3d; transition: transform .15s ease-out, box-shadow .3s;
+  box-shadow: 0 16px 30px rgba(40, 20, 5, .25); }
+
+/* sections rise in with depth */
+.three-d .rise { opacity: 0; transform: translateY(28px) rotateX(14deg); transform-origin: 50% 0;
+  transition: opacity .7s ease, transform .9s cubic-bezier(.2, .8, .2, 1); }
+.three-d .rise.in { opacity: 1; transform: none; }
+
+.tilt-btn { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); translate: -50% 0; z-index: 5;
+  border: 0; border-radius: 999px; padding: 10px 16px; font: 600 13px Inter, sans-serif;
+  background: color-mix(in srgb, var(--card) 85%, transparent); color: var(--ink); backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); box-shadow: 0 6px 20px rgba(0, 0, 0, .15); }
+
+@media (prefers-reduced-motion: reduce) {
+  .three-d .avatar { animation: none; }
+  .three-d .rise { opacity: 1; transform: none; }
+}
